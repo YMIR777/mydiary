@@ -1,0 +1,75 @@
+/* Light and Dark Theme Variables */
+/* Warm, cozy journal aesthetic */
+
+:root,
+[data-theme="light"] {
+  /* Background colors - warm beige like Claude's UI */
+  --bg-primary: #FAF9F7;
+  --bg-secondary: #F5F3F0;
+  --bg-tertiary: #EBE8E4;
+  --bg-elevated: #FFFFFF;
+
+  /* Text colors - warm dark brown */
+  --text-primary: #3D3D3D;
+  --text-secondary: #6B5E54;
+  --text-muted: #9B9189;
+  --text-inverse: #FFFFFF;
+
+  /* Accent colors - warm amber/gold */
+  --accent-primary: #D4A574;
+  --accent-primary-hover: #C49464;
+  --accent-secondary: #B8956E;
+  --accent-success: #7DB87D;
+  --accent-warning: #E5A84B;
+  --accent-danger: #D47474;
+
+  /* Border colors */
+  --border-primary: #E5E0DB;
+  --border-secondary: #EDE9E4;
+  --border-focus: #D4A574;
+
+  /* Mood colors */
+  --mood-happy: #F5C542;
+  --mood-sad: #7EB8D4;
+  --mood-angry: #D47474;
+  --mood-thinking: #A894D4;
+  --mood-idea: #6BC9A6;
+  --mood-loving: #E594B0;
+  --mood-tired: #A8A8A8;
+  --mood-celebrating: #E5A84B;
+
+  /* Shadows for light theme - multi-layer */
+  --shadow-color: rgba(61, 61, 61, 0.06);
+  --shadow-glow: rgba(212, 165, 116, 0.15);
+}
+
+[data-theme="dark"] {
+  /* Background colors - deeper warm tones */
+  --bg-primary: #1A1816;
+  --bg-secondary: #252220;
+  --bg-tertiary: #332F2B;
+  --bg-elevated: #2A2723;
+
+  /* Text colors */
+  --text-primary: #E8E4E0;
+  --text-secondary: #A8A098;
+  --text-muted: #6B635B;
+  --text-inverse: #1A1816;
+
+  /* Accent colors - warmer amber for dark mode */
+  --accent-primary: #D4A574;
+  --accent-primary-hover: #E5B584;
+  --accent-secondary: #B8956E;
+  --accent-success: #8DC98D;
+  --accent-warning: #E5B84B;
+  --accent-danger: #D48B8B;
+
+  /* Border colors */
+  --border-primary: #3D3832;
+  --border-secondary: #4A443D;
+  --border-focus: #D4A574;
+
+  /* Shadows for dark theme - deeper multi-layer */
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --shadow-glow: rgba(212, 165, 116, 0.1);
+}
